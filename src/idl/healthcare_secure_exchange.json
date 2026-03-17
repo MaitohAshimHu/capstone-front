@@ -1,0 +1,115 @@
+{
+  "address": "DTPAEsz5wxSsNnVF7i5rtvb4ttFtqvj7sx5YR2vBJd3M",
+  "metadata": {
+    "name": "healthcare_secure_exchange",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Created with Anchor"
+  },
+  "instructions": [
+    {
+      "name": "grant_access",
+      "discriminator": [
+        66,
+        88,
+        87,
+        113,
+        39,
+        22,
+        27,
+        165
+      ],
+      "accounts": [
+        {
+          "name": "patient_record",
+          "writable": true
+        },
+        {
+          "name": "patient",
+          "signer": true,
+          "relations": [
+            "patient_record"
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "doctor_pubkey",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "initialize_record",
+      "discriminator": [
+        92,
+        106,
+        172,
+        44,
+        148,
+        3,
+        42,
+        251
+      ],
+      "accounts": [
+        {
+          "name": "patient_record",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "patient",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "ipfs_cid",
+          "type": "string"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "PatientRecord",
+      "discriminator": [
+        66,
+        65,
+        121,
+        175,
+        222,
+        160,
+        195,
+        11
+      ]
+    }
+  ],
+  "types": [
+    {
+      "name": "PatientRecord",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "patient",
+            "type": "pubkey"
+          },
+          {
+            "name": "doctor",
+            "type": "pubkey"
+          },
+          {
+            "name": "ipfs_cid",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

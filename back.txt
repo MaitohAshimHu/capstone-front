@@ -1,0 +1,28 @@
+hash= 4hwLr2Ft75BJ8A8xEqtL4767hzgv5rVAJKtP16tvxmoiwxAF1NKaimt3pARGA68SvwHwxrDjvxJBmigpZex3hj1U
+
+
+Project Checkpoint: Healthcare Secure Exchange
+
+1. Backend Credentials (Rust/Solana)
+
+    Program ID: "DTPAEsz5wxSsNnVF7i5rtvb4ttFtqvj7sx5YR2vBJd3M"
+
+    Local Wallet Address: 7YmR68uV5tBRsxecMe6jE3Noc9p6NReBRGvqVojZ1Vkr
+
+    Sample Tx Hash: u35WKTVqV7qY1ZkbstHCy6q7vqyhDjoKdrE15m2PMK2K2qVDGszNzxDeAas4ezDggqR5GuoQrHpLb5rej5FUr3H
+
+2. Storage Credentials (IPFS)
+
+    Service: Pinata
+
+    JWT: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySW5mb3JtYXRpb24iOnsiaWQiOiI4NjFkMzE2NC02Nzk2LTQ3NmItYWU3OS00YmZjYjEyNmMwODIiLCJlbWFpbCI6ImFzaGltLmRldi5zZWNAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsInBpbl9wb2xpY3kiOnsicmVnaW9ucyI6W3siZGVzaXJlZFJlcGxpY2F0aW9uQ291bnQiOjEsImlkIjoiRlJBMSJ9LHsiZGVzaXJlZFJlcGxpY2F0aW9uQ291bnQiOjEsImlkIjoiTllDMSJ9XSwidmVyc2lvbiI6MX0sIm1mYV9lbmFibGVkIjpmYWxzZSwic3RhdHVzIjoiQUNUSVZFIn0sImF1dGhlbnRpY2F0aW9uVHlwZSI6InNjb3BlZEtleSIsInNjb3BlZEtleUtleSI6ImYwM2YwMzlmYzZkYjgwNDUwY2E4Iiwic2NvcGVkS2V5U2VjcmV0IjoiMzQ1MzdmMmU4NWYwNGE0YjJjNjM2YWUyMzEwNjcyZGRkNTdjMWIwMzU1Mjg2NTNhMDRhOTNjMTQ5NDZjZTY1MSIsImV4cCI6MTgwNTI4Mzk2OX0.iSveDo95zYR-9419yQzonuOZ80FA6JMoc2dEQgSexis
+
+    Test CID: QmDummyEncryptedHealthDataCID123456789
+
+3. Current Progress State
+
+    Phase 1-2 (Complete): Rust Smart Contract written, compiled, and deployed to Localnet.
+
+    Phase 3 (Complete): IPFS Pinata account set up and connection verified via script.
+
+    Phase 4 (Complete): Next.js Frontend scaffolded, Wallet Adapter integrated, and "Zero Trust" transaction successfully signed by Phantom.
